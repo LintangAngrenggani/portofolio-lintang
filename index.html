@@ -1,0 +1,1035 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lintang Angrenggani Kusuma Ratri — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Lintang Angrenggani Kusuma Ratri — Informatics Engineering student at IT-PLN, Web Developer, Project Coordinator, and Media Leader."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lenis Stylesheet -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Floating Pill Navigation -->
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-shell">
+        <a href="#hero" class="brand" data-scroll-to="#hero">
+          <span class="brand-mark">LA</span>
+          <span class="brand-name">Lintang Angrenggani K</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#projects" data-scroll-to="#projects">Projects</a>
+          <a href="#about" data-scroll-to="#about">About</a>
+          <a href="#experience" data-scroll-to="#experience">Experience</a>
+          <a href="#skills" data-scroll-to="#skills">Toolkit</a>
+          <a href="#certifications" data-scroll-to="#certifications">Badges</a>
+          <a href="#contact" class="nav-cta" data-scroll-to="#contact"
+            >Let's Talk</a
+          >
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="#projects" data-scroll-to="#projects">Projects</a>
+        <a href="#about" data-scroll-to="#about">About Me</a>
+        <a href="#experience" data-scroll-to="#experience"
+          >Leadership &amp; Impact</a
+        >
+        <a href="#skills" data-scroll-to="#skills">Core Toolkit</a>
+        <a href="#certifications" data-scroll-to="#certifications"
+          >Verified Badges</a
+        >
+        <a href="#contact" data-scroll-to="#contact">Let's Connect</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Split Bento -->
+      <section class="hero" id="hero">
+        <div class="hero-backdrop" aria-hidden="true">
+          <div class="hero-orb hero-orb-1"></div>
+          <div class="hero-orb hero-orb-2"></div>
+          <div class="hero-grid"></div>
+        </div>
+
+        <div class="container hero-container">
+          <div class="hero-split">
+            <div>
+              <div class="hero-badge-row">
+                <span class="status-pill">
+                  <span class="status-dot"></span>
+                  Informatics Engineering · IT-PLN
+                </span>
+                <span class="vibe-pill">Tech × Creative × Leadership</span>
+              </div>
+
+              <h1 class="hero-title" data-split-hero>
+                Lintang Angrenggani
+                <span class="serif-accent">Kusuma Ratri</span>
+              </h1>
+
+              <p class="hero-subtitle">
+                Informatics Engineering student at IT-PLN West Jakarta —
+                building
+                <strong>clean web interfaces</strong>, leading
+                <strong>student &amp; national programs</strong>, and turning
+                ideas into measurable impact.
+              </p>
+
+              <div class="hero-actions">
+                <a
+                  href="#projects"
+                  class="btn btn-primary"
+                  data-scroll-to="#projects"
+                >
+                  See Web Projects
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a
+                  href="#contact"
+                  class="btn btn-secondary"
+                  data-scroll-to="#contact"
+                >
+                  Let's Connect
+                </a>
+              </div>
+            </div>
+
+            <!-- Pink Spotlight Bento Card (Focus on Role & Craft, not GPA) -->
+            <aside class="hero-spotlight-card motion-card" data-float-card>
+              <div class="spotlight-top">
+                <div class="spotlight-avatar">LA</div>
+                <span class="spotlight-tag">IT-PLN · INFORMATICS</span>
+              </div>
+              <div class="spotlight-gpa-box">
+                <span class="spotlight-gpa-label">Current Focus</span>
+                <div class="spotlight-focus-val">
+                  Web Dev, Leadership &amp; Media
+                </div>
+              </div>
+              <div class="spotlight-chips">
+                <span>HTML / CSS / JS</span>
+                <span>Project Lead</span>
+                <span>Public Speaking</span>
+                <span>Creative Media</span>
+              </div>
+            </aside>
+          </div>
+
+          <div class="hero-metrics">
+            <article class="metric-card motion-card">
+              <span class="metric-value">GitHub</span>
+              <span class="metric-label">Featured &amp; More Builds</span>
+            </article>
+            <article class="metric-card motion-card">
+              <span class="metric-value">9+</span>
+              <span class="metric-label">Leadership &amp; Event Roles</span>
+            </article>
+            <article class="metric-card motion-card">
+              <span class="metric-value">7</span>
+              <span class="metric-label">Verified Certifications</span>
+            </article>
+            <article class="metric-card motion-card">
+              <span class="metric-value">B1</span>
+              <span class="metric-label">English Proficiency (BEES 80)</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marquee Strip -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Informatics Engineering</span><span class="dot-sep">✦</span>
+          <span>Web Development</span><span class="dot-sep">✦</span>
+          <span>Project Coordination</span><span class="dot-sep">✦</span>
+          <span>Public Speaking</span><span class="dot-sep">✦</span>
+          <span>Creative Media</span><span class="dot-sep">✦</span>
+          <span>IT-PLN Jakarta</span><span class="dot-sep">✦</span>
+          <span>Informatics Engineering</span><span class="dot-sep">✦</span>
+          <span>Web Development</span><span class="dot-sep">✦</span>
+          <span>Project Coordination</span><span class="dot-sep">✦</span>
+          <span>Public Speaking</span><span class="dot-sep">✦</span>
+          <span>Creative Media</span><span class="dot-sep">✦</span>
+          <span>IT-PLN Jakarta</span><span class="dot-sep">✦</span>
+        </div>
+      </div>
+
+      <!-- 01 / Projects Section -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-header section-header-row">
+            <div>
+              <span class="section-eyebrow">01 / Projects</span>
+              <h2 class="section-title" data-split-words>
+                Featured <span class="serif-accent">Builds.</span>
+              </h2>
+              <p class="section-lead">
+                A curated highlight from my projects—featuring 2 web builds and
+                1 upcoming Android Studio app. Explore all my other repositories
+                and builds on GitHub.
+              </p>
+            </div>
+
+            <a
+              href="https://github.com/LintangAngrenggani"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              More Projects on GitHub ↗
+            </a>
+          </div>
+
+          <div class="projects-bento" id="projectsBento">
+            <!-- Web Project 1 -->
+            <article class="surface-card project-bento-card motion-card">
+              <div class="project-frame">
+                <img
+                  src="./assets/projects/Dashboard GSM CONNECT.png"
+                  alt="Web Project 01 preview"
+                  data-lightbox-title="Web Project 01"
+                  data-lightbox-img
+                />
+                <span class="frame-chip">WEB PROJECT · 01</span>
+                <button type="button" class="frame-zoom-pill" data-zoom-trigger>
+                  Zoom
+                </button>
+              </div>
+              <div class="project-info">
+                <div class="project-meta-row">
+                  <span class="card-tag accent">Web Development</span>
+                  <span class="exp-org">Project 01</span>
+                </div>
+                <h3>Web Project 01 — GSM CONNECT</h3>
+                <p>
+                  Teaching Management System, Digital Report Cards, & Jarkoman
+                  Automation for Gerakan Sahabat Mengajar (GSM) IT-PLN
+                </p>
+                <div class="project-stack-row">
+                  <span>HTML / CSS</span>
+                  <span>JavaScript</span>
+                  <span>Responsive UI</span>
+                </div>
+                <div class="project-links-row">
+                  <a
+                    href="https://gsmconnect.site.je"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                  >
+                    Open Project Link ↗
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-secondary btn-sm"
+                    data-zoom-trigger
+                  >
+                    View Image
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web Project 2 -->
+            <article class="surface-card project-bento-card motion-card">
+              <div class="project-frame">
+                <img
+                  src="./assets/projects/index.png"
+                  alt="Web Project 02 preview"
+                  data-lightbox-title="Web Project 02"
+                  data-lightbox-img
+                />
+                <span class="frame-chip">WEB PROJECT · 02</span>
+                <button type="button" class="frame-zoom-pill" data-zoom-trigger>
+                  Zoom
+                </button>
+              </div>
+              <div class="project-info">
+                <div class="project-meta-row">
+                  <span class="card-tag accent">Web Development</span>
+                  <span class="exp-org">Project 02</span>
+                </div>
+                <h3>Web Project 02 — NadiOS</h3>
+                <p>
+                  This application provides features for setting goals, managing
+                  projects, organizing tasks, building habits, and writing
+                  journals. It also includes Nara AI, which assists users by
+                  providing priority recommendations and daily reflections.
+                </p>
+                <div class="project-stack-row">
+                  <span>HTML / CSS</span>
+                  <span>JavaScript</span>
+                  <span>Web App</span>
+                </div>
+                <div class="project-links-row">
+                  <a
+                    href="https://github.com/LintangAngrenggani/NadiOS-Personal-Productivity-Systems"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                  >
+                    Open Project Link ↗
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-secondary btn-sm"
+                    data-zoom-trigger
+                  >
+                    View Image
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Android Studio Coming Soon -->
+            <article
+              class="surface-card project-bento-card is-upcoming motion-card"
+            >
+              <div class="upcoming-badge-col">
+                <span class="card-tag accent">Mobile · Next Up</span>
+                <h3>Android Studio App</h3>
+                <p>
+                  Currently in preparation — upcoming Android Studio mobile
+                  project will appear here with screenshots and link once ready.
+                </p>
+              </div>
+              <div>
+                <span class="coming-soon-pill">✦ Coming Soon</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / About & Education -->
+      <section class="section section-alt" id="about">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">02 / Profile</span>
+            <h2 class="section-title" data-split-words>
+              About <span class="serif-accent">Me.</span>
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <article class="surface-card about-summary-card motion-card">
+              <div>
+                <span class="card-tag accent">Quick Intro</span>
+                <h3>Fast learner. Structured leader.</h3>
+                <p>
+                  I am an Informatics Engineering student at the Faculty of
+                  Energy Telematics, IT-PLN (Institut Teknologi PLN), West
+                  Jakarta, with strong academic and interpersonal skills.
+                </p>
+                <p>
+                  Experienced in project coordination, team leadership, and
+                  cross-functional collaboration—combining analytical thinking,
+                  creativity, and adaptability to deliver real results.
+                </p>
+              </div>
+              <div class="quick-links-row">
+                <a
+                  href="https://linkedin.com/in/LintangAngrenggani"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-chip"
+                >
+                  LinkedIn ↗
+                </a>
+                <a
+                  href="https://github.com/LintangAngrenggani"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-chip"
+                >
+                  GitHub ↗
+                </a>
+                <a
+                  href="https://instagram.com/lintang.aa_"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-chip"
+                >
+                  @lintang.aa_ ↗
+                </a>
+              </div>
+            </article>
+
+            <div class="education-stack">
+              <article class="surface-card edu-card is-pink-accent motion-card">
+                <div class="edu-top">
+                  <span class="card-tag accent">2024 – Present</span>
+                  <span class="edu-score-subtle">Informatics Engineering</span>
+                </div>
+                <h3>Institut Teknologi PLN (IT-PLN)</h3>
+                <p class="edu-location">West Jakarta, Jakarta</p>
+                <p class="edu-degree">
+                  Bachelor of Computer Science · GPA 3.92 / 4.00
+                </p>
+              </article>
+
+              <article class="surface-card edu-card motion-card">
+                <div class="edu-top">
+                  <span class="card-tag">2021 – 2024</span>
+                  <span class="edu-score-subtle">Natural Sciences</span>
+                </div>
+                <h3>SMA Negeri 2 Sragen</h3>
+                <p class="edu-location">Sragen, Central Java</p>
+                <p class="edu-degree">High School Diploma · Score 87 / 100</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / Experience -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header section-header-row">
+            <div>
+              <span class="section-eyebrow">03 / Experience</span>
+              <h2 class="section-title" data-split-words>
+                Leadership <span class="serif-accent">&amp; Impact.</span>
+              </h2>
+            </div>
+
+            <div
+              class="filter-tabs"
+              role="tablist"
+              aria-label="Filter experience by category"
+            >
+              <button
+                class="filter-btn exp-filter-btn is-active"
+                data-filter="all"
+                role="tab"
+                aria-selected="true"
+              >
+                All
+              </button>
+              <button
+                class="filter-btn exp-filter-btn"
+                data-filter="events"
+                role="tab"
+                aria-selected="false"
+              >
+                Events &amp; Treasury
+              </button>
+              <button
+                class="filter-btn exp-filter-btn"
+                data-filter="organizations"
+                role="tab"
+                aria-selected="false"
+              >
+                Organizations
+              </button>
+            </div>
+          </div>
+
+          <div class="experience-grid" id="experienceGrid">
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="events"
+            >
+              <div class="exp-meta">
+                <span class="card-tag accent">2026</span>
+                <span class="exp-org">TRAE SOLO @ Indonesia</span>
+              </div>
+              <h3>
+                Event Administration Officer — Hackathon: Unbound Creativity
+              </h3>
+              <ul class="exp-list">
+                <li>
+                  Managed end-to-end registration across 3 tracks: Game
+                  Development, Video Generation, and Productivity Enhancement.
+                </li>
+                <li>
+                  Maintained an accurate database of registered teams,
+                  participants, and submissions.
+                </li>
+                <li>
+                  Verified eligibility and administrative requirements prior to
+                  hackathon onboarding.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="events"
+            >
+              <div class="exp-meta">
+                <span class="card-tag accent">2026</span>
+                <span class="exp-org">Himpunan Informatika</span>
+              </div>
+              <h3>Treasurer — Funtastic Himpunan Informatika</h3>
+              <ul class="exp-list">
+                <li>
+                  Formulated and managed the overall event budget for the
+                  Informatics Student Association.
+                </li>
+                <li>
+                  Monitored daily cash flows, tracked expenditures, and ensured
+                  budget alignment.
+                </li>
+                <li>
+                  Disbursed logistics funds and maintained accurate invoices and
+                  receipts.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="events"
+            >
+              <div class="exp-meta">
+                <span class="card-tag">2025 – 2026</span>
+                <span class="exp-org">Campus Governance &amp; Training</span>
+              </div>
+              <h3>Treasurer — LKMM Pra-TD FTEN &amp; PEMIRA 2025</h3>
+              <ul class="exp-list">
+                <li>
+                  <strong>LKMM Pra-TD FTEN (2025)</strong> [2026]: Oversaw
+                  financial planning and transparent budget reporting for
+                  faculty training.
+                </li>
+                <li>
+                  <strong>PEMIRA (2025)</strong>: Managed student union election
+                  committee budgeting and operational disbursements.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="events"
+            >
+              <div class="exp-meta">
+                <span class="card-tag">2025</span>
+                <span class="exp-org">Himpunan Informatika</span>
+              </div>
+              <h3>Event Program Staff — Funtastic Himpunan Informatika</h3>
+              <ul class="exp-list">
+                <li>
+                  Conceptualized event themes, rundowns, and interactive
+                  activities to boost student engagement.
+                </li>
+                <li>
+                  Served as Master of Ceremonies (MC) for formal ceremonies and
+                  non-formal entertainment sessions.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="events"
+            >
+              <div class="exp-meta">
+                <span class="card-tag">2025</span>
+                <span class="exp-org">Karisma Arcana 2025</span>
+              </div>
+              <h3>Guest &amp; Participant Liaison Officer (Guide Staff)</h3>
+              <ul class="exp-list">
+                <li>
+                  Primary mentor and facilitator for a designated freshman group
+                  during university orientation.
+                </li>
+                <li>
+                  Guided new students on campus culture, academics, and
+                  logistical transition challenges.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="organizations"
+            >
+              <div class="exp-meta">
+                <span class="card-tag accent">2024 – Present</span>
+                <span class="exp-org">Institut Teknologi PLN</span>
+              </div>
+              <h3>Gerakan Sahabat Mengajar (GSM)</h3>
+              <ul class="exp-list">
+                <li>
+                  <strong>Head of Connection Department</strong> (Vidya Pradipa
+                  Period) &amp;
+                  <strong>Secretary of Connection Department</strong>.
+                </li>
+                <li>
+                  <strong>Event Program Coordinator</strong> ("Networking
+                  Academic" National Seminar &amp; "GSM x UHAMKA" Comparative
+                  Study).
+                </li>
+                <li>
+                  <strong>Sponsorship Coordinator</strong> ("Self Branding"),
+                  <strong>Field Coordinator</strong>, &amp;
+                  <strong>PR &amp; HSE (K3) Coordinator</strong> ("Pohon
+                  Etika").
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="organizations"
+            >
+              <div class="exp-meta">
+                <span class="card-tag accent">2024 – Present</span>
+                <span class="exp-org">Institut Teknologi PLN</span>
+              </div>
+              <h3>ITPLN MEDIA</h3>
+              <ul class="exp-list">
+                <li>
+                  <strong>Person in Charge (PIC)</strong> — Marketing &amp;
+                  Communication Division (OJT'18).
+                </li>
+                <li>
+                  <strong>Treasurer</strong> — Creative Competition National
+                  Event (2025) &amp; <strong>Administrative Staff</strong>.
+                </li>
+                <li>
+                  <strong>Master of Ceremonies (MC)</strong> — PT AGP PLN
+                  Persero Company Family Gathering.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="surface-card exp-card motion-card"
+              data-category="organizations"
+            >
+              <div class="exp-meta">
+                <span class="card-tag">2018 – 2025</span>
+                <span class="exp-org">Under DP3AP2KB</span>
+              </div>
+              <h3>Forum Anak Sukowati Kabupaten Sragen (FORASI)</h3>
+              <ul class="exp-list">
+                <li>
+                  <strong>FORASI Chairperson</strong>,
+                  <strong>Head of Public Relations</strong>, and
+                  <strong>Action Coordinator</strong> (CDF FORASI).
+                </li>
+                <li>
+                  <strong>District &amp; National Delegate</strong> (Central
+                  Java Conference &amp; National Child Forum Gathering).
+                </li>
+                <li>
+                  <strong>Advisory Board Member</strong> (KLA Assessment) &amp;
+                  <strong>Forum Facilitator &amp; Keynote Speaker</strong>.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / Skills & Competencies -->
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">04 / Skills</span>
+            <h2 class="section-title" data-split-words>
+              Core <span class="serif-accent">Toolkit.</span>
+            </h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="surface-card skill-card motion-card">
+              <div class="skill-card-head">
+                <div class="skill-icon">⟨/⟩</div>
+                <h3>Web &amp; Programming</h3>
+              </div>
+              <p class="skill-desc">
+                Building clean web interfaces, scripting workflows, and managing
+                data.
+              </p>
+              <div class="skill-meter-list">
+                <div>
+                  <div class="skill-meter-top">
+                    <span>HTML / CSS</span><span>Advanced</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 92%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="skill-meter-top">
+                    <span>Python</span><span>Intermediate</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 74%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="skill-meter-top">
+                    <span>SQL</span><span>Intermediate</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 72%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="skill-meter-top">
+                    <span>WordPress (CMS)</span><span>Proficient</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 80%"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="surface-card skill-card motion-card">
+              <div class="skill-card-head">
+                <div class="skill-icon">✦</div>
+                <h3>Creative &amp; Media</h3>
+              </div>
+              <p class="skill-desc">
+                Visual storytelling, graphic layouts, and short-form video
+                production.
+              </p>
+              <div class="skill-meter-list">
+                <div>
+                  <div class="skill-meter-top">
+                    <span>Canva</span><span>Advanced</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 94%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="skill-meter-top">
+                    <span>CapCut</span><span>Advanced</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 90%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="skill-meter-top">
+                    <span>Adobe Lightroom</span><span>Intermediate</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 74%"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="surface-card skill-card motion-card">
+              <div class="skill-card-head">
+                <div class="skill-icon">◈</div>
+                <h3>Data &amp; Office</h3>
+              </div>
+              <p class="skill-desc">
+                Financial budgeting, event databases, and structured
+                documentation.
+              </p>
+              <div class="skill-meter-list">
+                <div>
+                  <div class="skill-meter-top">
+                    <span>Microsoft Excel</span><span>Advanced</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 92%"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="skill-meter-top">
+                    <span>Microsoft Word</span><span>Advanced</span>
+                  </div>
+                  <div class="skill-bar-track">
+                    <div class="skill-bar-fill" style="width: 94%"></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="surface-card skill-card motion-card">
+              <div class="skill-card-head">
+                <div class="skill-icon">◎</div>
+                <h3>Soft Skills</h3>
+              </div>
+              <p class="skill-desc">
+                Leading cross-functional teams, hosting events, and strategic
+                communication.
+              </p>
+              <div class="tag-cloud">
+                <span class="skill-pill"
+                  >Leadership &amp; Team Coordination</span
+                >
+                <span class="skill-pill">Public Speaking</span>
+                <span class="skill-pill"
+                  >Strategic Networking &amp; Partnership</span
+                >
+                <span class="skill-pill"
+                  >Analytical &amp; Critical Thinking</span
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 / Certifications -->
+      <section class="section" id="certifications">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow">05 / Certifications</span>
+            <h2 class="section-title" data-split-words>
+              Verified <span class="serif-accent">Badges.</span>
+            </h2>
+          </div>
+
+          <div class="cert-grid">
+            <article class="surface-card cert-card motion-card">
+              <div class="cert-top-row">
+                <span class="cert-issuer">Dicoding Indonesia</span>
+                <span class="cert-num">01</span>
+              </div>
+              <h3>Prompt Engineering for Software Developers</h3>
+              <span class="cert-badge">AI &amp; Engineering</span>
+            </article>
+
+            <article class="surface-card cert-card motion-card">
+              <div class="cert-top-row">
+                <span class="cert-issuer">Dicoding Indonesia</span>
+                <span class="cert-num">02</span>
+              </div>
+              <h3>Foundations of Data Science (Belajar Dasar Data Science)</h3>
+              <span class="cert-badge">Data Science</span>
+            </article>
+
+            <article class="surface-card cert-card motion-card">
+              <div class="cert-top-row">
+                <span class="cert-issuer">Dicoding Indonesia</span>
+                <span class="cert-num">03</span>
+              </div>
+              <h3>Foundations of AI (Belajar Dasar AI)</h3>
+              <span class="cert-badge">Artificial Intelligence</span>
+            </article>
+
+            <article class="surface-card cert-card motion-card">
+              <div class="cert-top-row">
+                <span class="cert-issuer">Dicoding Indonesia</span>
+                <span class="cert-num">04</span>
+              </div>
+              <h3>
+                Introduction to Python Programming (Pemrograman dengan Python)
+              </h3>
+              <span class="cert-badge">Programming</span>
+            </article>
+
+            <article class="surface-card cert-card motion-card">
+              <div class="cert-top-row">
+                <span class="cert-issuer">Dicoding Indonesia</span>
+                <span class="cert-num">05</span>
+              </div>
+              <h3>Financial Literacy</h3>
+              <span class="cert-badge">Finance</span>
+            </article>
+
+            <article class="surface-card cert-card motion-card">
+              <div class="cert-top-row">
+                <span class="cert-issuer">MySkills</span>
+                <span class="cert-num">06</span>
+              </div>
+              <h3>Software Engineering: Introduction to WordPress</h3>
+              <span class="cert-badge">Web &amp; CMS</span>
+            </article>
+
+            <article class="surface-card cert-card cert-card-wide motion-card">
+              <div>
+                <span class="cert-issuer">07 · BEES Certification</span>
+                <h3>
+                  English – Basic English Education Standardization (BEES)
+                </h3>
+              </div>
+              <span class="cert-badge accent"
+                >Score: 80 · B1 - Intermediate</span
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 / Contact Section (No Phone / WA Number) -->
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div
+            class="contact-panel surface-card motion-card"
+            data-no-hover="true"
+          >
+            <div class="contact-content">
+              <span class="section-eyebrow">06 / Contact</span>
+              <h2 class="section-title" data-split-words>
+                Let's <span class="serif-accent">Connect.</span>
+              </h2>
+              <p class="contact-copy">
+                Open for web collaborations, internships, event coordination, or
+                speaking opportunities.
+              </p>
+
+              <div class="contact-actions">
+                <a
+                  href="mailto:lintangangrenggani@gmail.com"
+                  class="btn btn-primary"
+                >
+                  Email Lintang
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  id="copyEmailBtn"
+                  data-email="lintangangrenggani@gmail.com"
+                >
+                  Copy Email
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-links-grid">
+              <a
+                href="mailto:lintangangrenggani@gmail.com"
+                class="contact-item"
+              >
+                <span class="contact-label">Email</span>
+                <span class="contact-value">lintangangrenggani@gmail.com</span>
+              </a>
+              <a
+                href="https://linkedin.com/in/LintangAngrenggani"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+              >
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value"
+                  >linkedin.com/in/LintangAngrenggani ↗</span
+                >
+              </a>
+              <a
+                href="https://github.com/LintangAngrenggani"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+              >
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value"
+                  >github.com/LintangAngrenggani ↗</span
+                >
+              </a>
+              <a
+                href="https://instagram.com/lintang.aa_"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+              >
+                <span class="contact-label">Instagram</span>
+                <span class="contact-value">@lintang.aa_ ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Lintang Angrenggani Kusuma Ratri.</p>
+        <a href="#hero" class="back-top" data-scroll-to="#hero"
+          >Back to top ↑</a
+        >
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div
+      class="lightbox"
+      id="projectLightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxTitle"
+    >
+      <div class="lightbox-dialog">
+        <div class="lightbox-header">
+          <h3 id="lightboxTitle">Project Preview</h3>
+          <button
+            type="button"
+            class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Close preview"
+          >
+            ×
+          </button>
+        </div>
+        <div class="lightbox-media">
+          <img src="" alt="Expanded project preview" id="lightboxImg" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      Notification
+    </div>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+
+    <!-- Main Script -->
+    <script defer src="./main.js"></script>
+  </body>
+</html>
